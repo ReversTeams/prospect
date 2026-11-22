@@ -1,0 +1,4 @@
+{
+  "_about": "Feature gates. \u0027feature\u0027 is what a mod asks about (excavate:vein_mining, essentials:teleport...), \u0027scope\u0027 a dimension id or * , \u0027anyOf\u0027 gate expressions: the feature is open when any of them is. Example: { \"feature\": \"excavate:vein_mining\", \"anyOf\": [\"conflux:node/phoenixconflux:px_core\"] }",
+  "bindings": []
+}

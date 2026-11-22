@@ -2,9 +2,62 @@
   "disabled": [],
   "globalScale": 1.0,
   "buttonScale": {},
-  "buttonAnchor": {},
-  "hideCount": {},
-  "hoverCount": {},
+  "buttonAnchor": {
+    "__suite_settings__": [
+      0,
+      36,
+      0,
+      53
+    ],
+    "phantasia": [
+      0,
+      18,
+      0,
+      53
+    ],
+    "phoenix_archive": [
+      0,
+      53,
+      0,
+      53
+    ],
+    "phoenix_essentials.weather": [
+      0,
+      24,
+      0,
+      24
+    ],
+    "phoenix_essentials.time": [
+      0,
+      24,
+      0,
+      44
+    ],
+    "phoenix_continuum": [
+      0,
+      -1,
+      0,
+      53
+    ]
+  },
+  "hideCount": {
+    "phoenix_continuum": 2
+  },
+  "hoverCount": {
+    "phoenix_essentials.weather": 44,
+    "phoenix_essentials.gamemode": 20,
+    "phoenix_chronicles": 61,
+    "phoenix_essentials.trash": 15,
+    "phoenix_continuum": 31,
+    "phoenix_essentials.settings": 16,
+    "phoenix_domains": 18,
+    "phantasia": 83,
+    "phoenix_guilds": 38,
+    "phoenix_essentials.time": 35,
+    "phoenix_excavate": 25,
+    "phoenix_archive": 105,
+    "solaris": 13
+  },
   "gravityMode": false,
   "gravityPlaced": []
 }

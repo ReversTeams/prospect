@@ -1,0 +1,752 @@
+[transport]
+	#電動液体ポンプが1 tickの最初の1 mBを搬出する電力（FE）
+	#範囲: 1〜2,147,483,647（整数）
+	# Default: 100
+	# Range: > 1
+	pumpStartFe = 100
+	#21億 mB/tでのポンプ電力（FE/t）。開始電力から直線補間し、それ以上の流量にも同じ傾きを使う。開始電力以下にすると定額
+	#範囲: 1〜2,147,483,647（整数）
+	# Default: 10000000
+	# Range: > 1
+	pumpFeAtHighFlow = 10000000
+	#0で流量に応じた電力。正の値で旧方式の固定単価（FE/mB、最小0.001、0.001刻み）を指定する
+	#範囲: 0.0〜2,147,483,647
+	# Default: 0.0
+	# Range: 0.0 ~ 2.147483647E9
+	pumpFePerMb = 0.0
+	#経路全体で残る電力の割合の下限。0で損失100%を許容
+	#範囲: 0.0〜1.0
+	# Default: 0.5
+	# Range: 0.0 ~ 1.0
+	minimumCableEfficiency = 0.5
+	#ケーブルの転送上限（FE/t）
+	#範囲: 1〜9,223,372,036,854,775,807
+	# Default: 2000
+	# Range: 1 ~ 9223372036854775807
+	copperCableRate = 2000
+	#ケーブル1ブロックあたりの損失率。経路の最低効率は minimumCableEfficiency で指定
+	#範囲: 0.0〜1.0
+	# Default: 0.001
+	# Range: 0.0 ~ 1.0
+	copperCableLoss = 0.001
+	#ケーブルの転送上限（FE/t）
+	#範囲: 1〜9,223,372,036,854,775,807
+	# Default: 1000000
+	# Range: 1 ~ 9223372036854775807
+	superconductingCableRate = 1000000
+	#ケーブル1ブロックあたりの損失率。経路の最低効率は minimumCableEfficiency で指定
+	#範囲: 0.0〜1.0
+	# Default: 0.0
+	# Range: 0.0 ~ 1.0
+	superconductingCableLoss = 0.0
+	#ケーブルの転送上限（FE/t）
+	#範囲: 1〜9,223,372,036,854,775,807
+	# Default: 100000000
+	# Range: 1 ~ 9223372036854775807
+	topologicalCableRate = 100000000
+	#ケーブル1ブロックあたりの損失率。経路の最低効率は minimumCableEfficiency で指定
+	#範囲: 0.0〜1.0
+	# Default: 0.0
+	# Range: 0.0 ~ 1.0
+	topologicalCableLoss = 0.0
+	#ケーブルの転送上限（FE/t）
+	#範囲: 1〜9,223,372,036,854,775,807
+	# Default: 9223372036854775807
+	# Range: 1 ~ 9223372036854775807
+	horizonCableRate = 9223372036854775807
+	#ケーブル1ブロックあたりの損失率。経路の最低効率は minimumCableEfficiency で指定
+	#範囲: 0.0〜1.0
+	# Default: 0.0
+	# Range: 0.0 ~ 1.0
+	horizonCableLoss = 0.0
+	#液体パイプの転送上限（mB/t）
+	#範囲: 1〜9,223,372,036,854,775,807
+	# Default: 2000
+	# Range: 1 ~ 9223372036854775807
+	copperPipeRate = 2000
+	#液体パイプの転送上限（mB/t）
+	#範囲: 1〜9,223,372,036,854,775,807
+	# Default: 32000
+	# Range: 1 ~ 9223372036854775807
+	vacuumPipeRate = 32000
+	#液体パイプの転送上限（mB/t）
+	#範囲: 1〜9,223,372,036,854,775,807
+	# Default: 512000
+	# Range: 1 ~ 9223372036854775807
+	superfluidPipeRate = 512000
+	#液体パイプの転送上限（mB/t）
+	#範囲: 1〜9,223,372,036,854,775,807
+	# Default: 9223372036854775807
+	# Range: 1 ~ 9223372036854775807
+	horizonPipeRate = 9223372036854775807
+
+[stages]
+	#段階1の機械レシピの加工時間倍率（最低1 tick）
+	#範囲: 0.000001〜1,000,000,000.0
+	# Default: 1.0
+	# Range: 1.0E-6 ~ 1.0E9
+	stage1TimeMultiplier = 1.0
+	#段階1の機械レシピの電力倍率
+	#範囲: 0.0〜1,000,000,000.0
+	# Default: 1.0
+	# Range: 0.0 ~ 1.0E9
+	stage1EnergyMultiplier = 1.0
+	#段階2の機械レシピの加工時間倍率（最低1 tick）
+	#範囲: 0.000001〜1,000,000,000.0
+	# Default: 1.0
+	# Range: 1.0E-6 ~ 1.0E9
+	stage2TimeMultiplier = 1.0
+	#段階2の機械レシピの電力倍率
+	#範囲: 0.0〜1,000,000,000.0
+	# Default: 1.0
+	# Range: 0.0 ~ 1.0E9
+	stage2EnergyMultiplier = 1.0
+	#段階3の機械レシピの加工時間倍率（最低1 tick）
+	#範囲: 0.000001〜1,000,000,000.0
+	# Default: 1.0
+	# Range: 1.0E-6 ~ 1.0E9
+	stage3TimeMultiplier = 1.0
+	#段階3の機械レシピの電力倍率
+	#範囲: 0.0〜1,000,000,000.0
+	# Default: 1.0
+	# Range: 0.0 ~ 1.0E9
+	stage3EnergyMultiplier = 1.0
+	#段階4の機械レシピの加工時間倍率（最低1 tick）
+	#範囲: 0.000001〜1,000,000,000.0
+	# Default: 1.0
+	# Range: 1.0E-6 ~ 1.0E9
+	stage4TimeMultiplier = 1.0
+	#段階4の機械レシピの電力倍率
+	#範囲: 0.0〜1,000,000,000.0
+	# Default: 1.0
+	# Range: 0.0 ~ 1.0E9
+	stage4EnergyMultiplier = 1.0
+	#段階5の機械レシピの加工時間倍率（最低1 tick）
+	#範囲: 0.000001〜1,000,000,000.0
+	# Default: 1.0
+	# Range: 1.0E-6 ~ 1.0E9
+	stage5TimeMultiplier = 1.0
+	#段階5の機械レシピの電力倍率
+	#範囲: 0.0〜1,000,000,000.0
+	# Default: 1.0
+	# Range: 0.0 ~ 1.0E9
+	stage5EnergyMultiplier = 1.0
+
+[android]
+	#通常の液体・化学物質タンク1室の容量
+	#範囲: 1〜2,147,483,647
+	# Default: 32000
+	# Range: > 1
+	androidTankCapacity = 32000
+	#複合タンクの各室の容量
+	#範囲: 1〜2,147,483,647
+	# Default: 16000
+	# Range: > 1
+	androidDualTankCapacity = 16000
+	#追加バッテリー装着前の充電容量
+	#範囲: 1〜2,147,483,647
+	# Default: 2800
+	# Range: > 1
+	androidBatteryCapacity = 2800
+	#ステーションでの充電量/t
+	#範囲: 0〜2,147,483,647
+	# Default: 28
+	# Range: > 0
+	dockChargePerTick = 28
+	#携帯充電器での充電量/t
+	#範囲: 0〜2,147,483,647
+	# Default: 28
+	# Range: > 0
+	portableChargePerTick = 28
+	#太陽光での充電量/t
+	#範囲: 0〜2,147,483,647
+	# Default: 14
+	# Range: > 0
+	solarChargePerTick = 14
+	#休息時の充電量/t
+	#範囲: 0〜2,147,483,647
+	# Default: 10
+	# Range: > 0
+	restChargePerTick = 10
+
+[machines]
+	#専用加工機・発電機・暗黒物質装置・宇宙チャンバーのタンク容量倍率
+	#範囲: 0.000001〜1,000,000,000.0
+	# Default: 1.0
+	# Range: 1.0E-6 ~ 1.0E9
+	dedicatedTankMultiplier = 1.0
+	#降着ジェット鍛造炉の照射以外の5工程の時間倍率
+	#範囲: 0.000001〜1,000,000,000.0
+	# Default: 1.0
+	# Range: 1.0E-6 ~ 1.0E9
+	forgePhaseTimeMultiplier = 1.0
+	#精密組立台に同時装着できる組立盤拡張アップグレードの数
+	#範囲: 1〜2,147,483,647（個）
+	# Default: 1
+	# Range: > 1
+	stockUpgradeLimit = 1
+	#アップグレード1個で各マスに追加するスタック数。重ならないアイテムは常に1個
+	#範囲: 0〜2,147,483,647（スタック）
+	# Default: 3
+	# Range: > 0
+	extraStacksPerUpgrade = 3
+	#オーバークロック・チップ装着時の処理速度倍率
+	#範囲: 0.000001〜1,000,000,000.0
+	# Default: 3.0
+	# Range: 1.0E-6 ~ 1.0E9
+	overclockSpeedMultiplier = 3.0
+	#オーバークロック・チップ装着時の毎tickの電力倍率。総電力量固定の工程は所要時間から算出
+	#範囲: 0.0〜1,000,000,000.0
+	# Default: 4.0
+	# Range: 0.0 ~ 1.0E9
+	overclockPowerMultiplier = 4.0
+	#汎用加工装置の通常の材料・製品枠の容量。組立盤と道具は専用の上限を使う
+	#範囲: 1〜2,147,483,647（スタック）
+	# Default: 1
+	# Range: > 1
+	machineSlotStacks = 1
+	#汎用加工装置の各レシピ用タンク容量
+	#範囲: 1〜2,147,483,647（mB）
+	# Default: 8000
+	# Range: > 1
+	machineTankCapacity = 8000
+	#汎用加工装置の1工程で仕上げる最大回数。追加分には材料・出力の空き・回数分の蓄電が必要。個別の効果がある加工は1 tickあたり256回に分けて続行
+	#範囲: 1〜2,147,483,647（回）
+	# Default: 1
+	# Range: > 1
+	machineBatchLimit = 1
+
+[drone]
+	#発送1便の固定電力（FE）
+	#範囲: 0〜2,147,483,647
+	# Default: 2000
+	# Range: > 0
+	shipmentBaseFe = 2000
+	#発送距離1ブロックあたりの電力（FE）
+	#範囲: 0〜2,147,483,647
+	# Default: 50
+	# Range: > 0
+	shipmentFePerBlock = 50
+	#1便に積み込む荷物枠の上限
+	#範囲: 1〜9
+	# Default: 9
+	# Range: 1 ~ 9
+	cargoStacksPerFlight = 9
+	#1便に積める液体の量（mB）
+	#範囲: 1〜2,147,483,647
+	# Default: 64000
+	# Range: > 1
+	fluidCapsuleCapacity = 64000
+	#段階1の梱包箱・液体カプセルの飛行用電池容量（FE）
+	#範囲: 1〜2,147,483,647
+	# Default: 10000
+	# Range: > 1
+	crateTier1Capacity = 10000
+	#段階2の梱包箱・液体カプセルの飛行用電池容量（FE）
+	#範囲: 1〜2,147,483,647
+	# Default: 40000
+	# Range: > 1
+	crateTier2Capacity = 40000
+	#段階3の梱包箱・液体カプセルの飛行用電池容量（FE）
+	#範囲: 1〜2,147,483,647
+	# Default: 160000
+	# Range: > 1
+	crateTier3Capacity = 160000
+
+[general]
+	#難易度の倍率を個別の値の上に掛ける。casual: スター不要・触媒寿命×2・遺構の再生×0.5・ウォーデンHP×0.5・殻の圧縮量×0.5。expert: スター×2・触媒寿命×0.75・修復2回まで・殻の圧縮量×1.5・点火エネルギー×2。standard と custom は個別の値のまま
+	#範囲: "casual" / "standard" / "expert" / "custom"
+	preset = "standard"
+	#設定ファイルの移行版。1で旧設備、2～4で液体ポンプの旧既定値を更新する。個別に調整した値は引き継ぐ
+	#範囲: 0〜100（整数）
+	# Default: 0
+	# Range: 0 ~ 100
+	settingsVersion = 4
+
+[netherStar]
+	#エキゾチック物質1回の製作に要るネザースターの数。0で不要
+	#範囲: 0〜16（整数）
+	# Default: 1
+	# Range: 0 ~ 16
+	starsPerExoticBatch = 1
+	#エキゾチック物質1回の製作で出る数
+	#範囲: 1〜64（整数）
+	# Default: 8
+	# Range: 1 ~ 64
+	exoticBatchSize = 8
+	#シンギュラリティ・コア1個に要るネザースターの数
+	#範囲: 0〜16（整数）
+	# Default: 1
+	# Range: 0 ~ 16
+	starsPerSingularityCore = 1
+	#人工星核をネザースターの代わりに使えるか（false ならSingulo の装置のレシピは本物のネザースターだけを受け付ける）
+	#範囲: true / false
+	allowArtificialStarCore = true
+	#人工星核1個に要るジェット凝縮体の数
+	#範囲: 1〜64（整数）
+	# Default: 4
+	# Range: 1 ~ 64
+	artificialStarCoreJetCondensate = 4
+
+[power]
+	#発電量の共通倍率。衝撃発電・Pリアクターのペレットによる発電も対象。0で発電を停止
+	#範囲: 0.0〜1,000,000,000.0
+	# Default: 1.0
+	# Range: 0.0 ~ 1.0E9
+	generatorOutputMultiplier = 1.0
+	#熱電発電機の温度差1Kあたり出力
+	#範囲: 0.001〜10.0（FE/t・K）
+	# Default: 0.1
+	# Range: 0.001 ~ 10.0
+	thermoelectricCoefficient = 0.1
+	#水素燃料電池の最大出力
+	#範囲: 0〜2,147,483,647（FE/t）
+	# Default: 240
+	# Range: > 0
+	fuelCellOutput = 240
+	#衝撃発電パネルで落下距離1ブロックから得る電力
+	#範囲: 0〜2,147,483,647（FE）
+	# Default: 1000
+	# Range: > 0
+	impactEnergyPerBlock = 1000
+	#極低温タービンの最大出力（液体窒素はこれに見合う量だけ使う。取り戻せる電力は、冷却塔で液体窒素に詰めた電力の9割まで）
+	#範囲: 1〜2,147,483,647（FE/t）
+	# Default: 4500
+	# Range: > 1
+	cryoTurbineOutput = 4500
+	#ミュオン触媒核融合炉の出力
+	#範囲: 1〜2,147,483,647（FE/t）
+	# Default: 4000
+	# Range: > 1
+	fusionReactorOutput = 4000
+	#量子熱機関の出力
+	#範囲: 1〜2,147,483,647（FE/t）
+	# Default: 200000
+	# Range: > 1
+	quantumEngineOutput = 200000
+	#縮退熱炉の出力
+	#範囲: 1〜2,147,483,647（FE/t）
+	# Default: 5000000
+	# Range: > 1
+	degenerateFurnaceOutput = 5000000
+	#量子熱機関・縮退熱炉に1段下の触媒を入れたときの出力（定格に対する割合）。装置の速度倍率 lowerTierSpeed とは別
+	#範囲: 0.0〜1.0
+	# Default: 0.25
+	# Range: 0.0 ~ 1.0
+	generatorLowerTierOutput = 0.25
+	#質量ペレット1個の質量エネルギー（降着効率を掛ける前）
+	#範囲: 1〜（FE）
+	# Default: 20000000000
+	# Range: 1 ~ 9223372036854775807
+	penroseEnergyPerPellet = 20000000000
+	#ワームホール生成器が10秒のあいだ毎tick必要とする電力
+	#範囲: 1〜2000000000（FE/t）
+	# Default: 100000000
+	# Range: 1 ~ 2000000000
+	wormholeGeneratorPower = 100000000
+	#重力パネル1枚が働くのに毎tick必要な電力
+	#範囲: 0〜1,000,000（FE/t）
+	# Default: 40
+	# Range: 0 ~ 1000000
+	gravityPanelPower = 40
+	#Pリアクターの出力上限
+	#範囲: 1〜（FE/t）
+	# Default: 2100000000
+	# Range: 1 ~ 9223372036854775807
+	penroseMaxOutput = 2100000000
+	#エディントン限界（炉心質量1,000あたり毎秒の投入上限）
+	#範囲: 0.1〜100.0
+	# Default: 1.0
+	# Range: 0.1 ~ 100.0
+	eddingtonPelletsPerSecondPer1000Mass = 1.0
+	#Pリアクターの点火エネルギー
+	#範囲: 1〜（FE）
+	# Default: 50000000000
+	# Range: 1 ~ 9223372036854775807
+	ignitionEnergy = 50000000000
+	#点火エネルギーを注ぎ込む制限時間
+	#範囲: 1〜600（秒）
+	# Default: 10
+	# Range: 1 ~ 600
+	ignitionWindowSeconds = 10
+	#加工装置の消費電力倍率
+	#範囲: 0.0〜1,000,000,000.0
+	# Default: 1.0
+	# Range: 0.0 ~ 1.0E9
+	machineEnergyMultiplier = 1.0
+	#加工装置の基本蓄電容量・受電速度・容量アップグレードの倍率。最大2,147,483,647 FE
+	#範囲: 1.0〜1,000,000,000.0
+	# Default: 1.0
+	# Range: 1.0 ~ 1.0E9
+	machineBufferMultiplier = 1.0
+
+[forge]
+	#並列カセット装着時の鍛造炉の最大同時加工数。材料・電力・出力枠に収まる量を加工
+	#範囲: 1〜2,147,483,647（回）
+	# Default: 4
+	# Range: > 1
+	parallelBatchLimit = 4
+	#降着ジェット鍛造炉の点火に注ぐ電力（点火の時間は ignitionWindowSeconds。Pリアクターと同じ）
+	#範囲: 1〜（FE）
+	# Default: 25000000000
+	# Range: 1 ~ 9223372036854775807
+	jetForgeIgnitionEnergy = 25000000000
+	#降着ジェット鍛造炉が1 tick に受け取る電力の上限（運転に要る電力はレシピで決まる。既定のコラプサー・インゴットは照射中 250 MFE/t）
+	#範囲: 1〜（FE/t）
+	# Default: 1000000000
+	# Range: 1 ~ 9223372036854775807
+	jetForgeMaxInput = 1000000000
+
+[catalyst]
+	#すべての触媒の寿命倍率
+	#範囲: 0.1〜100.0
+	# Default: 1.0
+	# Range: 0.1 ~ 100.0
+	lifetimeMultiplier = 1.0
+	#ミュオン触媒の寿命
+	#範囲: 1〜1440（分）
+	# Default: 20
+	# Range: 1 ~ 1440
+	muonLifetimeMinutes = 20
+	#BE凝縮触媒の寿命
+	#範囲: 1〜1440（分）
+	# Default: 30
+	# Range: 1 ~ 1440
+	boseLifetimeMinutes = 30
+	#時間結晶触媒の寿命
+	#範囲: 1〜1440（分）
+	# Default: 45
+	# Range: 1 ~ 1440
+	timeCrystalLifetimeMinutes = 45
+	#シンギュラリティ・コアの寿命（埋め込み時は無期限）
+	#範囲: 1〜1440（分）
+	# Default: 60
+	# Range: 1 ~ 1440
+	singularityLifetimeMinutes = 60
+	#1段下の触媒を入れたときの速度倍率
+	#範囲: 0.0〜1.0
+	# Default: 0.5
+	# Range: 0.0 ~ 1.0
+	lowerTierSpeed = 0.5
+	#1段下の触媒を入れたときの消費倍率
+	#範囲: 1.0〜10.0
+	# Default: 2.0
+	# Range: 1.0 ~ 10.0
+	lowerTierConsumption = 2.0
+	#要求電力のこの割合を下回ると不完全反応になる
+	#範囲: 0.0〜1.0
+	# Default: 0.8
+	# Range: 0.0 ~ 1.0
+	underpowerThreshold = 0.8
+	#不完全反応時の触媒消費倍率
+	#範囲: 1.0〜10.0
+	# Default: 1.5
+	# Range: 1.0 ~ 10.0
+	underpowerConsumption = 1.5
+	#失活触媒から1ティア下の原料を回収できる割合（既定0.25で失活触媒4個から1個。0でリサイクルなし）
+	#範囲: 0.0〜1.0
+	# Default: 0.25
+	# Range: 0.0 ~ 1.0
+	spentRecycleRatio = 0.25
+	#時間結晶の育成に要る稼働tick（既定8分）
+	#範囲: 20〜1,000,000（tick）
+	# Default: 9600
+	# Range: 20 ~ 1000000
+	timeCrystalGrowthTicks = 9600
+
+[compression]
+	#縮退物質殻1個に要る岩石の圧縮ブロックLv3
+	#範囲: 0〜9（整数）
+	# Default: 4
+	# Range: 0 ~ 9
+	shellRockLv3 = 4
+	#縮退物質殻1個に要る金属圧縮ブロックLv2（金属の核）
+	#範囲: 0〜9（整数）
+	# Default: 1
+	# Range: 0 ~ 9
+	shellMetalCores = 1
+	#縮退物質殻1個の圧縮熱を除くのに要る液体窒素（ストレンジ物質版はこの半分。0.10.0 で液体窒素の加工電力と必要量を調整したため、旧名 shellCoolantMb から改名して既定値を1200に）。プリセットの倍率を掛けても装置のタンク1つ（8,000 mB）が上限
+	#範囲: 0〜8,000（mB）
+	# Default: 1200
+	# Range: 0 ~ 8000
+	shellNitrogenMb = 1200
+	#縮退物質殻1個から作れる炉殻ブロックの数
+	#範囲: 1〜64（整数）
+	# Default: 24
+	# Range: 1 ~ 64
+	reactorPlatesPerShell = 24
+	#混成ボーナス（Lv1が3種類以上ならLv2を8個で作れる）
+	#範囲: true / false
+	mixedBonusEnabled = true
+	#混成ボーナスに要る元ブロックの種類数
+	#範囲: 2〜9（整数）
+	# Default: 3
+	# Range: 2 ~ 9
+	mixedBonusMinKinds = 3
+	#圧縮機の処理速度倍率
+	#範囲: 0.1〜100.0
+	# Default: 1.0
+	# Range: 0.1 ~ 100.0
+	compressorSpeedMultiplier = 1.0
+
+[ruins]
+	#残響の番人の基本体力。通常難易度はこの75%
+	#範囲: 1〜2,147,483,647
+	# Default: 320
+	# Range: > 1
+	sentinelHealth = 320
+	#重力の澱の基本体力。通常難易度はこの400/450倍
+	#範囲: 1〜2,147,483,647
+	# Default: 450
+	# Range: > 1
+	remnantHealth = 450
+	#ファウンドリの基本体力。通常難易度はこの280/380倍
+	#範囲: 1〜2,147,483,647
+	# Default: 380
+	# Range: > 1
+	overseerHealth = 380
+	#遺構ボス全種の基本体力に掛ける倍率。最低1 HP
+	#範囲: 0.000001〜1,000,000,000.0
+	# Default: 1.0
+	# Range: 1.0E-6 ~ 1.0E9
+	bossHealthMultiplier = 1.0
+	#遺構ボスが与える攻撃ダメージの倍率。0で攻撃ダメージなし
+	#範囲: 0.0〜1,000,000,000.0
+	# Default: 1.0
+	# Range: 0.0 ~ 1.0E9
+	bossDamageMultiplier = 1.0
+	#遺構の中身が再生するまでの日数倍率。0で再生なし
+	#範囲: 0.0〜10.0
+	# Default: 1.0
+	# Range: 0.0 ~ 10.0
+	regenDaysMultiplier = 1.0
+	#1回の遠征で拾える回収物の数の倍率
+	#範囲: 0.1〜10.0
+	# Default: 1.0
+	# Range: 0.1 ~ 10.0
+	lootCountMultiplier = 1.0
+	#回収物（原本・復元品）の使用回数の倍率
+	#範囲: 0.1〜10.0
+	# Default: 1.0
+	# Range: 0.1 ~ 10.0
+	usesMultiplier = 1.0
+	#修復・再復元のたびに最大使用回数に掛かる倍率
+	#範囲: 0.1〜1.0
+	# Default: 0.75
+	# Range: 0.1 ~ 1.0
+	repairWear = 0.75
+	#修復・再復元できる回数
+	#範囲: 0〜100（整数）
+	# Default: 3
+	# Range: 0 ~ 100
+	maxRepairs = 3
+	#何ティア下の回収物を自動探査機で回収できるか（N−2ルール）
+	#範囲: 1〜4（整数）
+	# Default: 2
+	# Range: 1 ~ 4
+	probeAutomationOffset = 2
+	#自動探査機の回収量（手動遠征比）
+	#範囲: 0.0〜1.0
+	# Default: 0.5
+	# Range: 0.0 ~ 1.0
+	probeYieldMultiplier = 0.5
+	#ホライズン・ウォーデンのHP
+	#範囲: 1〜2,147,483,647
+	# Default: 1200
+	# Range: > 1
+	wardenHealth = 1200
+	#挑戦者が全員離れたら番人が戻って全回復するか（最後の記録者以外は3分の猶予がある）
+	#範囲: true / false
+	wardenResetOnLeave = true
+	#覚醒したホライズン・ウォーデン（攻略後の再戦）の体力の倍率（wardenHealth に掛ける）
+	#範囲: 1.0〜20.0
+	# Default: 2.5
+	# Range: 1.0 ~ 20.0
+	awakenedWardenHealthMultiplier = 2.5
+	#覚醒したホライズン・ウォーデンが与えるダメージの倍率
+	#範囲: 1.0〜10.0
+	# Default: 1.5
+	# Range: 1.0 ~ 10.0
+	awakenedWardenDamageMultiplier = 1.5
+	#エルゴ球の大蛇（沈んだ炉心区画のボス）のHP
+	#範囲: 1〜2,147,483,647
+	# Default: 1600
+	# Range: > 1
+	leviathanHealth = 1600
+	#最後の記録者（隠しボス）のHP
+	#範囲: 1〜2,147,483,647
+	# Default: 2400
+	# Range: > 1
+	archivistHealth = 2400
+	#覚醒した番人（残響の番人・重力の澱・エルゴ球の大蛇の再戦）の体力の倍率
+	#範囲: 1.0〜20.0
+	# Default: 2.5
+	# Range: 1.0 ~ 20.0
+	awakenedGuardianHealthMultiplier = 2.5
+	#覚醒した番人が与えるダメージの倍率
+	#範囲: 1.0〜10.0
+	# Default: 1.5
+	# Range: 1.0 ~ 10.0
+	awakenedGuardianDamageMultiplier = 1.5
+	#挑戦者が1人増えるごとに増えるボスの体力（もとの体力に対する割合）
+	#範囲: 0.0〜4.0
+	# Default: 0.5
+	# Range: 0.0 ~ 4.0
+	bossHealthPerPlayer = 0.5
+	#挑戦者が1人増えるごとに、ボスの技の間が縮む割合（0.6倍まで）
+	#範囲: 0.0〜0.5
+	# Default: 0.08
+	# Range: 0.0 ~ 0.5
+	bossPacePerPlayer = 0.08
+	#ボスの強さに数える挑戦者の上限
+	#範囲: 1〜32（整数）
+	# Default: 6
+	# Range: 1 ~ 32
+	bossMaxScaledPlayers = 6
+	#ボスの落とす物と覚醒の報酬を、挑戦者の人数ぶん出すか（経験値の合計も。経験値は部屋の挑戦者で等しく分ける）
+	#範囲: true / false
+	bossLootPerPlayer = true
+	#ボスを倒したときの経験値の倍率
+	#範囲: 0.0〜10.0
+	# Default: 1.0
+	# Range: 0.0 ~ 10.0
+	bossXpMultiplier = 1.0
+	#ボスのハードモード（0.4.1 までの体力とダメージを基準にした高難度。新しい技はそのまま使い、大蛇の光線などは通常より強い）
+	#範囲: true / false
+	bossHardMode = false
+	#ボス戦で受けた・与えたダメージを logs/singulo-combat.log に記録するか（調整用）
+	#範囲: true / false
+	bossCombatLog = false
+
+[echo]
+	#型の残響の欠片が割れるまでの回数
+	#範囲: 1〜1000（整数）
+	# Default: 16
+	# Range: 1 ~ 1000
+	templateUses = 16
+	#残響の欠片1個の複製に要るスカルク
+	#範囲: 1〜64（整数）
+	# Default: 16
+	# Range: 1 ~ 64
+	sculkPerShard = 16
+
+[hazards]
+	#引力帯の半径。0で引力なし
+	#範囲: 0〜64（ブロック）
+	# Default: 24
+	# Range: 0 ~ 64
+	blackHolePullRadius = 24
+	#リングの外での弱い引力の最大加速度（ブロック/tick²）
+	#範囲: 0.0〜1.0
+	# Default: 0.04
+	# Range: 0.0 ~ 1.0
+	blackHolePullStrength = 0.04
+	#リングの内側での強い引力の加速度（ブロック/tick²、中心に近いほど強い）
+	#範囲: 0.0〜2.0
+	# Default: 0.25
+	# Range: 0.0 ~ 2.0
+	blackHoleInnerPullStrength = 0.25
+	#事象の地平線に触れたものを必ず消す（どんな体力・耐性・無敵も無視）
+	#範囲: true / false
+	eventHorizonKill = true
+	#潮汐ダメージ帯の半径。0で無効
+	#範囲: 0〜16（ブロック）
+	# Default: 4
+	# Range: 0 ~ 16
+	tidalDamageRadius = 4
+	#炉心の蒸発バーストが外殻の外を壊すか
+	#範囲: true / false
+	evaporationBurstDamagesWorld = false
+	#ストレンジレットの発生
+	#範囲: true / false
+	strangeletEnabled = true
+	#ストレンジレットが変換する最大ブロック数
+	#範囲: 0〜4096
+	# Default: 512
+	# Range: 0 ~ 4096
+	strangeletMaxBlocks = 512
+	#ストレンジレットが広がる最大半径
+	#範囲: 0〜32（ブロック）
+	# Default: 8
+	# Range: 0 ~ 32
+	strangeletMaxRadius = 8
+	#水素の容器が壊れたときの小爆発
+	#範囲: true / false
+	hydrogenLeakExplosion = true
+	#重力時間膨張ゾーン（処理×0.8、触媒劣化×0.5）
+	#範囲: true / false
+	timeDilationEnabled = true
+	#Tシリンダーの加速倍率
+	#範囲: 1.0〜10.0
+	# Default: 2.0
+	# Range: 1.0 ~ 10.0
+	tiplerSpeedMultiplier = 2.0
+	#Tシリンダーが時間を加速する半径
+	#範囲: 1〜32（ブロック）
+	# Default: 16
+	# Range: 1 ~ 32
+	tiplerRadius = 16
+	#イベントホライズン・シールドの半径（電力は半径の二乗に比例）
+	#範囲: 4〜64（ブロック）
+	# Default: 32
+	# Range: 4 ~ 64
+	shieldRadius = 32
+
+[genesis]
+	#創世炉の種火に注ぐ電力
+	#範囲: 1〜（FE）
+	# Default: 1500000000000
+	# Range: 1 ~ 9223372036854775807
+	genesisSeedEnergy = 1500000000000
+	#創世炉が1 tick に受け取る電力の上限
+	#範囲: 1〜（FE/t）
+	# Default: 1000000000
+	# Range: 1 ~ 9223372036854775807
+	genesisMaxInput = 1000000000
+	#安定化のあいだ、進むのに要る維持の電力
+	#範囲: 0〜（FE/t）
+	# Default: 100000000
+	# Range: 0 ~ 9223372036854775807
+	genesisUpkeep = 100000000
+	#質量生成で、質量1あたりの電力（これに 10^希少度 を掛ける）
+	#範囲: 1〜（FE）
+	# Default: 1000000000
+	# Range: 1 ~ 9223372036854775807
+	genesisBaseCost = 1000000000
+	#宇宙が生まれたとき、エピローグの画面を出すか
+	#範囲: true / false
+	genesisEndingScreen = true
+
+[gear]
+	#慣性制御ガントレットの射程
+	#範囲: 4〜32（ブロック）
+	# Default: 12
+	# Range: 4 ~ 32
+	gauntletRange = 12
+	#グラビトン・マニピュレーターの射程
+	#範囲: 8〜64（ブロック）
+	# Default: 24
+	# Range: 8 ~ 64
+	manipulatorRange = 24
+
+[performance]
+	#引力判定の間隔
+	#範囲: 1〜100（tick）
+	# Default: 5
+	# Range: 1 ~ 100
+	pullCheckIntervalTicks = 5
+	#ワールドライン・アンカーの最大半径
+	#範囲: 0〜16（チャンク）
+	# Default: 5
+	# Range: 0 ~ 16
+	maxAnchorChunkRadius = 5
+	#1人が同時に動かせるワールドライン・アンカー（小・上位の合計）の数。0で無制限。上限を超えたアンカーは置けるが動かない（先に動き出したものが優先）。この版より前に置いたアンカーは、置き直すまで数えない
+	#範囲: 0〜1000
+	# Default: 8
+	# Range: 0 ~ 1000
+	maxAnchorsPerPlayer = 8
+
+[sharing]
+	#持ち主と同じバニラのチーム（/team）の人も、アンドロイド・ドローン・作業指令台を使える（許可証で人を絞っていても、チームの人は登録しなくてよい）。ドローン発着ポートは持ち主とチームの人だけ
+	#範囲: true / false
+	shareWithTeam = true

@@ -1,0 +1,48 @@
+[drill]
+	#Block hardness the drill chews through per tick. Stone is 1.5, deepslate 3, obsidian 50.
+	# Default: 2.0
+	# Range: 0.1 ~ 100.0
+	digSpeed = 2.0
+	#Blocks harder than this are left alone. Unbreakable blocks like bedrock are always skipped.
+	# Default: 60.0
+	# Range: 0.0 ~ 1000.0
+	maxHardness = 60.0
+	#Keep the blocks the drill mines. They go into the vehicle storage, and drop on the ground once it is full.
+	dropItems = true
+
+[movement]
+	#Top forward speed in blocks per second. Reverse is 60% of this.
+	# Default: 2.4
+	# Range: 0.5 ~ 10.0
+	maxSpeed = 2.4
+
+[fuel]
+	#How long fuel lasts compared to a furnace. A furnace burns coal for 80 seconds
+	#and a lava bucket for 1000 seconds. At 2.0, coal drives for 160 seconds and lava for about 33 minutes.
+	#Driving and drilling each burn fuel, so drilling while driving uses it twice as fast.
+	# Default: 2.0
+	# Range: 0.1 ~ 100.0
+	fuelMultiplier = 2.0
+	#Size of the fuel tank in ticks of driving. The default holds two lava buckets.
+	# Default: 80000
+	# Range: 1000 ~ 10000000
+	tankSize = 80000
+	#Anything that burns in a furnace can fuel the drill, modded fuels included, and lasts as long as it
+	#would in a furnace (times fuelMultiplier). Set to false to only take coal, charcoal, coal blocks, lava buckets
+	#and whatever is in customFuels.
+	furnaceFuels = true
+	#Furnace fuels that burn for fewer ticks than this are not taken, so planks, sticks and wooden tools
+	#never get burned by accident. Coal burns for 1600 ticks, a plank for 300. Lower it to allow weaker fuels.
+	#Coal, lava and anything in customFuels always work.
+	# Default: 1600
+	# Range: 0 ~ 1000000
+	minimumBurnTime = 1600
+	#Extra fuels, or new burn times for existing ones, as "item=ticks" or "#tag=ticks". Coal burns for 1600 ticks.
+	#An entry without =ticks burns as long as coal. Set something to 0 to stop it being used as fuel.
+	#Example: customFuels = ["examplemod:coal_coke=3200", "#forge:coal_coke=3200", "minecraft:blaze_rod=0"]
+	customFuels = []
+	#Fuel the Smelting Module uses for each item it smelts, in ticks of driving
+	#(driving with the drill on uses 2 per tick). 0 makes smelting free.
+	# Default: 1
+	# Range: 0 ~ 10000
+	smeltFuelCost = 1

@@ -56,15 +56,15 @@
     "block": true,
     "entity": true
   },
-  "hammerlib": {
-    "root": true
-  },
   "jade_access": {
     "held_item": true,
     "sign": true,
     "block": true,
     "entity": true,
     "entity_variant": true
+  },
+  "ftbquests": {
+    "barrier": true
   },
   "jade": {
     "coordinates.rel": false,
@@ -77,14 +77,41 @@
     "block_properties": false,
     "mod_name": true
   },
-  "corpse": {
-    "corpse": true
-  },
   "balm": {
     "jade": true
   },
+  "ae2": {
+    "part_icon": true,
+    "charger": true,
+    "debug": true,
+    "part_tooltip": true,
+    "grid_node_state": true,
+    "pattern_provider": true,
+    "part_mod_name": true,
+    "power_storage": true,
+    "crafting_monitor": true,
+    "part_name": true
+  },
   "phoenix_continuum": {
     "info": true
+  },
+  "singulo": {
+    "machine": true
+  },
+  "hammerlib": {
+    "root": true
+  },
+  "enderio_conduit_opt": {
+    "conduit_info": true
+  },
+  "agritechevolved": {
+    "planter_info": true
+  },
+  "enderio": {
+    "soul_bound": true
+  },
+  "corpse": {
+    "corpse": true
   },
   "storagedrawers": {
     "display.stacklimit": true,

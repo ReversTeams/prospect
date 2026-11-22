@@ -1,0 +1,4 @@
+{
+  "_about": "Tiers change Phoenix Essentials\u0027 settings per player as gates open. \u0027when\u0027 is a gate expression (a | b \u0026 !c; blank is always open), \u0027scope\u0027 a dimension id or *, and \u0027set\u0027 any setting of the server config by its name, e.g. homesPerPlayer, teleportCooldownSeconds, rtpMaxRadius, rtpAllowedDimensions, enableRtp. Tiers apply in order, so list them from the lowest up. Example: { \"when\": \"conflux:discipline\", \"set\": { \"homesPerPlayer\": 3 } }",
+  "tiers": []
+}

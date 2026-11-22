@@ -1,0 +1,14 @@
+#Currency used when a price rule does not specify one.
+defaultCurrency = "coins"
+#item|price|currency[|nbt], for example minecraft:diamond|100|coins
+priceRules = []
+#nbt|multiplier applies to every item; item|nbt|multiplier targets one item
+nbtMultipliers = []
+#Whether item tooltips show the configured sell price.
+showPriceTooltip = true
+#Currency IDs allowed in item price tooltips. Leave empty to show all currencies.
+priceTooltipCurrencies = []
+#DEBUG ONLY. Enables the F8 GUI layout editor. Disabled by default.
+enableLayoutDebug = false
+#DEBUG ONLY. Logs the item, NBT and result of every dynamic KubeJS price call.
+debugDynamicPrice = false
