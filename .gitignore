@@ -74,6 +74,8 @@ generated_datapacks
 /config/solaris/waypoints
 /phantasia/seen_worlds
 /cache
+/.zarith
+/panoptic
 
 # explicitly included config
 !config/ProjectE/client.toml
