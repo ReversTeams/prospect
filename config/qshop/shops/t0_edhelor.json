@@ -1,0 +1,15 @@
+{
+  "id": "t0_edhelor",
+  "uuid": "583fb1d1-44ed-4760-a06c-e39c1e648b86",
+  "displayName": "Edhelor Heavy Industries",
+  "currency": "coins",
+  "icon": "",
+  "tabs": [
+    {
+      "uuid": "6d2cba40-f17e-4e4e-ac53-bcac6e6de1ce",
+      "name": "lang:qshop.shop.t0_edhelor",
+      "entries": []
+    }
+  ],
+  "entries": []
+}

@@ -1,0 +1,16 @@
+{
+  "id": "t2_applied",
+  "uuid": "267fa2d7-f9b9-4b92-a3e3-683a46407e25",
+  "displayName": "A.T.",
+  "currency": "coins",
+  "icon": "H4sIAAAAAAAA/+NiYOBgYMpMYeBLTDWySsspzayITyktLmFmYE3OL80rYWBgYGQAAOXrmT4lAAAA",
+  "tabs": [
+    {
+      "uuid": "c6ed52ea-2400-4f13-97fd-e8d31ee84ebe",
+      "name": "Machines",
+      "icon": "H4sIAAAAAAAA/+NiYOBgYMpMYZAsSivJz88pTkosTrXKTUzOyMxLjU8rSsxNZWZgTc4vzSthYGBgZAAAe2soOjAAAAA\u003d",
+      "entries": []
+    }
+  ],
+  "entries": []
+}

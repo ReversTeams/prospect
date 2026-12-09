@@ -1,0 +1,28 @@
+{
+  "id": "t2_paraluce",
+  "uuid": "6570ef23-b91c-4240-b9ba-14b3a5d20d24",
+  "displayName": "Para.",
+  "currency": "coins",
+  "icon": "H4sIAAAAAAAA/+NiYOBgYMpMYZDJzcxLTS5KTCuxSs1LSS3KTcyLLy5ILM+LT01PZ2ZgTc4vzSthYGBgZAAA82zXBzMAAAA\u003d",
+  "tabs": [
+    {
+      "uuid": "12482f51-64b1-4f73-ba72-35886fa72e69",
+      "name": "Machines",
+      "icon": "H4sIAAAAAAAA/+NiYOBgYMpMYZAsSivJz88pTkosTrXKTUzOyMxLjU8rSsxNZWZgTc4vzSthYGBgZAAAe2soOjAAAAA\u003d",
+      "entries": []
+    },
+    {
+      "uuid": "7b201003-89ca-4b2a-9642-6f63264edd43",
+      "name": "Logistics",
+      "icon": "H4sIAAAAAAAA/+NiYOBgYMpMYRAqzsxLL83Jt0rLKc1MiS/ILEhlZmBNzi/NK2FgYGBkAABBeilYKQAAAA\u003d\u003d",
+      "entries": []
+    },
+    {
+      "uuid": "63e72764-512e-4707-988f-51fb7504c7a6",
+      "name": "Anomalous",
+      "icon": "H4sIAAAAAAAA/+NiYOBgYMpMYVAuLilKzEtPzU0sKUktssrMK85MzyiJL85ILEqJTy6qLC5JzGFmYE3OL80rYWBgYGQAADKPa5w6AAAA",
+      "entries": []
+    }
+  ],
+  "entries": []
+}

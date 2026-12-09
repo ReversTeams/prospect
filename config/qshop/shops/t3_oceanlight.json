@@ -1,0 +1,15 @@
+{
+  "id": "t3_oceanlight",
+  "uuid": "6fe1aea8-3897-4af6-9960-f1c5025e7534",
+  "displayName": "Oceanlight Technologies",
+  "currency": "coins",
+  "icon": "",
+  "tabs": [
+    {
+      "uuid": "fb3c3719-05ec-4741-ae9f-d62d3da92ea1",
+      "name": "Oceanlight Technologies",
+      "entries": []
+    }
+  ],
+  "entries": []
+}

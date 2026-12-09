@@ -1,0 +1,22 @@
+{
+  "id": "t2_orphelan",
+  "uuid": "c395ac07-dc21-4c7e-8d69-2a26207f9a37",
+  "displayName": "O.C.",
+  "currency": "coins",
+  "icon": "H4sIAAAAAAAA/+NiYOBgYMpMYRDJKanItCrLLCnKzM+JT0otKspMLWZmYE3OL80rYWBgYGQAAAWgRtMrAAAA",
+  "tabs": [
+    {
+      "uuid": "93d9c162-9085-4b90-91c0-4e3107a727e6",
+      "name": "Organics",
+      "icon": "H4sIAAAAAAAA/+NiYOBgYMpMYRDNzcxLTS5KTCuxKs9ITSyJL05NTSlmZmBNzi/NK2FgYGBkAABKaEA6LAAAAA\u003d\u003d",
+      "entries": []
+    },
+    {
+      "uuid": "d5931711-5b91-48c4-b33e-200d20226194",
+      "name": "Machines",
+      "icon": "H4sIAAAAAAAA/+NiYOBgYMpMYZAsSivJz88pTkosTrXKTUzOyMxLjU8rSsxNZWZgTc4vzSthYGBgZAAAe2soOjAAAAA\u003d",
+      "entries": []
+    }
+  ],
+  "entries": []
+}

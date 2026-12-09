@@ -1,0 +1,15 @@
+{
+  "id": "t3_jlcybernetics",
+  "uuid": "74044de3-0c66-441f-a851-48f97f485e04",
+  "displayName": "J.L. Cybernetics",
+  "currency": "coins",
+  "icon": "",
+  "tabs": [
+    {
+      "uuid": "febb180e-37f4-4bcc-bdaa-67a98e5e45c5",
+      "name": "J.L. Cybernetics",
+      "entries": []
+    }
+  ],
+  "entries": []
+}

@@ -1,0 +1,28 @@
+{
+  "id": "t1_teal",
+  "uuid": "b48221cf-4672-4db2-949c-61031fe5ca2e",
+  "displayName": "T.E.",
+  "currency": "coins",
+  "icon": "H4sIAAAAAAAA/+NiYOBgYMpMYZAoKMovLkhNLknOL0q1KklNzIkvSUzKSS1hZmBNzi/NK2FgYGBkAACfqf27LwAAAA\u003d\u003d",
+  "tabs": [
+    {
+      "uuid": "b7584e54-dd77-4498-8593-a3f9c4a4619c",
+      "name": "Lights",
+      "icon": "H4sIAAAAAAAA/+NiYOBgYMpMYRDLzcxLTS5KTCuxKs4vzYnPScwrSS3KY2ZgTc4vzSthYGBgZAAABHLWdy0AAAA\u003d",
+      "entries": []
+    },
+    {
+      "uuid": "ffc26144-14b4-42f4-9a7d-b1e3ea3622ba",
+      "name": "Power",
+      "icon": "H4sIAAAAAAAA/+NiYOBgYMpMYZBJLMpMzStJtUrJLC7ISayMz81PKc1JjS/IL08tYmZgTc4vzSthYGBgZAAA4vOC9jMAAAA\u003d",
+      "entries": []
+    },
+    {
+      "uuid": "f392a644-8497-4bc8-9e8d-90d64f9ead0d",
+      "name": "Drones",
+      "icon": "H4sIAAAAAAAA/+NiYOBgYMpMYRBOKcrPSy22KshPzk4tiQfzmBlYk/NL80oYGBgYGQCPJMnLKgAAAA\u003d\u003d",
+      "entries": []
+    }
+  ],
+  "entries": []
+}

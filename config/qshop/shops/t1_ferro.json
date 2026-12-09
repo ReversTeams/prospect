@@ -1,0 +1,22 @@
+{
+  "id": "t1_ferro",
+  "uuid": "048a6198-cf84-4e51-bdba-fb137efc4b00",
+  "displayName": "Ferro",
+  "currency": "coins",
+  "icon": "H4sIAAAAAAAA/+NiYOBgYMpMYRDKzcxLTS5KTCuxKkosj88sys9jZmBNzi/NK2FgYGBkAADMWPpPKQAAAA\u003d\u003d",
+  "tabs": [
+    {
+      "uuid": "8a259409-b511-48c9-96b7-6a95e36a696d",
+      "name": "Ores",
+      "icon": "H4sIAAAAAAAA/+NiYOBgYMpMYeDLzcxLTS5KTCuxSs5PzGFmYE3OL80rYWBgYGQAAI9Q0NglAAAA",
+      "entries": []
+    },
+    {
+      "uuid": "1a8056e1-71a2-4f28-93e5-1f1d5ce91b6b",
+      "name": "Tools",
+      "icon": "H4sIAAAAAAAA/+NiYOBgYMpMYRDKzcxLTS5KTCuxyizKz4tPrEhlZmBNzi/NK2FgYGBkAABHbrtSKQAAAA\u003d\u003d",
+      "entries": []
+    }
+  ],
+  "entries": []
+}

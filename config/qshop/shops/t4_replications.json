@@ -1,0 +1,15 @@
+{
+  "id": "t4_replications",
+  "uuid": "e9daa7a3-e8ad-4362-8ec1-fa01eab42f4b",
+  "displayName": "Rare Replications",
+  "currency": "coins",
+  "icon": "",
+  "tabs": [
+    {
+      "uuid": "007a7d85-7b29-4985-8e90-3ed1b8fdcf9d",
+      "name": "Rare Replications",
+      "entries": []
+    }
+  ],
+  "entries": []
+}

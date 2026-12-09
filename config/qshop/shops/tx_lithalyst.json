@@ -1,0 +1,22 @@
+{
+  "id": "tx_lithalyst",
+  "uuid": "765bc517-13d4-4939-881c-f739ec9f0851",
+  "displayName": "Lith.",
+  "currency": "coins",
+  "icon": "H4sIAAAAAAAA/+NiYOBgYMpMYZBJzUtJLcrMtyrILwcyUlPiwQLxBamJRTnMDKzJ+aV5JQwMDIwMALA8ZV4zAAAA",
+  "tabs": [
+    {
+      "uuid": "0e1d33c4-f66c-4eba-af7b-894e61939af2",
+      "name": "Ores",
+      "icon": "H4sIAAAAAAAA/+NiYOBgYMpMYeDLzcxLTS5KTCuxSs5PzGFmYE3OL80rYWBgYGQAAI9Q0NglAAAA",
+      "entries": []
+    },
+    {
+      "uuid": "13d83eb3-4f6f-4214-af3a-cb7527c7e046",
+      "name": "Machines",
+      "icon": "H4sIAAAAAAAA/+NiYOBgYMpMYZAsSivJz88pTkosTrXKTUzOyMxLjU8rSsxNZWZgTc4vzSthYGBgZAAAe2soOjAAAAA\u003d",
+      "entries": []
+    }
+  ],
+  "entries": []
+}

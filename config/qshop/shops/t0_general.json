@@ -1,0 +1,15 @@
+{
+  "id": "t0_general",
+  "uuid": "87155d19-8d68-4f30-bb20-20f5f51bc37b",
+  "displayName": "General Hydrocarbons",
+  "currency": "coins",
+  "icon": "",
+  "tabs": [
+    {
+      "uuid": "7eba5ff8-ae41-4e8b-981c-d13d189def03",
+      "name": "lang:qshop.shop.t0_general",
+      "entries": []
+    }
+  ],
+  "entries": []
+}

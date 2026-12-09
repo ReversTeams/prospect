@@ -1,0 +1,52 @@
+{
+  "id": "tx_morgan",
+  "uuid": "e49cca31-6312-46fd-a14b-58aba8d511ab",
+  "displayName": "MM.",
+  "currency": "coins",
+  "icon": "H4sIAAAAAAAA/+NiYOBgYMpMYRDIzcxLTS5KTCuxKs5ITSwqZmZgTc4vzSthYGBgZAAA7tBYoCcAAAA\u003d",
+  "tabs": [
+    {
+      "uuid": "7f1251c8-fbab-42e6-86d9-93fc7a60022f",
+      "name": "Materials",
+      "icon": "H4sIAAAAAAAA/+NiYOBgYMpMYRDIzcxLTS5KTCuxSirKTM4uZmZgTc4vzSthYGBgZAAAOTd2eCcAAAA\u003d",
+      "entries": [
+        {
+          "uuid": "4d0a3099-4f93-4cbb-bcee-d1a74f90cf99",
+          "type": "BUY",
+          "item": "H4sIAAAAAAAA/+NiYOBgYMpMYeDLzcxLTS5KTCuxSsksKmFmYE3OL80rYWBgYGQAAEySJ6slAAAA",
+          "currency": "credit",
+          "price": 100.0
+        }
+      ]
+    },
+    {
+      "uuid": "3ea131e6-c1b1-4fc0-a863-b7d897692e23",
+      "name": "Goods",
+      "icon": "H4sIAAAAAAAA/+NiYOBgYMpMYZBOTszLS02JT8/PTym2gnKSE4uK8kuKmRlYk/NL80oYGBgYGQDvySzeMgAAAA\u003d\u003d",
+      "entries": [
+        {
+          "uuid": "ca79bb59-6741-48cd-bcec-8fdbd9681636",
+          "type": "BUY",
+          "item": "H4sIAAAAAAAA/+NiYOBgYMpMYeDLzcxLTS5KTCuxyk7NKWBmYE3OL80rYWBgYGQAAHB6OnolAAAA",
+          "currency": "credit",
+          "price": 1.0
+        }
+      ]
+    },
+    {
+      "uuid": "ec65302f-1cfd-47df-bc7a-c09eaaf6d615",
+      "name": "Vehicles",
+      "icon": "H4sIAAAAAAAA/+NiYOBgYMpMYZBKKcrMySlLzchMzkm1AnPioTxmBtbk/NK8EgYGBkYGALV3l+kxAAAA",
+      "entries": []
+    }
+  ],
+  "entries": [
+    {
+      "uuid": "4d0a3099-4f93-4cbb-bcee-d1a74f90cf99",
+      "type": "BUY",
+      "item": "H4sIAAAAAAAA/+NiYOBgYMpMYeDLzcxLTS5KTCuxSsksKmFmYE3OL80rYWBgYGQAAEySJ6slAAAA",
+      "currency": "credit",
+      "price": 100.0
+    }
+  ]
+}

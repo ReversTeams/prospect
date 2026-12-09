@@ -1,0 +1,15 @@
+{
+  "id": "t3_grande",
+  "uuid": "fa72b5e9-4999-46a2-8a71-805ada480e74",
+  "displayName": "Grande Thermics",
+  "currency": "coins",
+  "icon": "",
+  "tabs": [
+    {
+      "uuid": "69f8bb94-4a3b-4274-b25f-ef4462ae9dfc",
+      "name": "Grande Thermics",
+      "entries": []
+    }
+  ],
+  "entries": []
+}

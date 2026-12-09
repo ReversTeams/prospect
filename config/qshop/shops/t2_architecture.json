@@ -1,0 +1,28 @@
+{
+  "id": "t2_architecture",
+  "uuid": "3d2cb167-27d0-4ce4-b825-dad50e96a3b4",
+  "displayName": "A.C.",
+  "currency": "coins",
+  "icon": "H4sIAAAAAAAA/+NiYOBgYMpMYZDPzcxLTS5KTCuxysxLSy0uSU2JLy7Jz0uNTyrKTM4uZmZgTc4vzSthYGBgZAAA4I6LzDYAAAA\u003d",
+  "tabs": [
+    {
+      "uuid": "65b9f90b-ac79-4436-98aa-37f93b912927",
+      "name": "Materials",
+      "icon": "H4sIAAAAAAAA/+NiYOBgYMpMYRDIzcxLTS5KTCuxSirKTM4uZmZgTc4vzSthYGBgZAAAOTd2eCcAAAA\u003d",
+      "entries": []
+    },
+    {
+      "uuid": "3484ffb5-9029-4bf9-b807-d189de6a1b70",
+      "name": "Tools",
+      "icon": "H4sIAAAAAAAA/+NiYOBgYMpMYRDKzcxLTS5KTCuxyizKz4tPrEhlZmBNzi/NK2FgYGBkAABHbrtSKQAAAA\u003d\u003d",
+      "entries": []
+    },
+    {
+      "uuid": "c3a1dc5c-850a-406d-b256-a80e124ea09d",
+      "name": "Machines",
+      "icon": "H4sIAAAAAAAA/+NiYOBgYMpMYZAsSivJz88pTkosTrXKTUzOyMxLjU8rSsxNZWZgTc4vzSthYGBgZAAAe2soOjAAAAA\u003d",
+      "entries": []
+    }
+  ],
+  "entries": []
+}
